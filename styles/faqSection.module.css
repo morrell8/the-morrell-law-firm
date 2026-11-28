@@ -1,0 +1,25 @@
+.button {
+  font-family: "Friz Quadrata";
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  letter-spacing: 4px;
+  text-align: center;
+  padding: 10px 32px;
+  background-color: #061333;
+  border: 1px solid #ffffff;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+  transition: letter-spacing 0.3s ease;
+}
+
+.button:hover {
+  letter-spacing: 5px;
+}
+
+@media (max-width: 1024px) {
+  .button {
+    font-size: 12px;
+    padding: 8px 20px;
+  }
+}

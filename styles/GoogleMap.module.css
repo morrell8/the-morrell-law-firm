@@ -1,0 +1,9 @@
+.googleMap {
+  width: 100%;
+}
+
+@media (max-width: 556px) {
+  .googleMap {
+    background-color: black;
+  }
+}

@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Typefaces. The live site uses Friz Quadrata (headings) and Times New Roman
+ * (body text). Those font files are commercial and are not included here.
+ * The stacks below use them when they are installed on the visitor's device
+ * and otherwise fall back to similar fonts. To serve your own licensed font
+ * files, add @font-face rules here (see README, "Fonts").
+ */
+:root {
+  --font-friz-quadrata: "Friz Quadrata", "Friz Quadrata Std", "Friz Quadrata TT", Georgia, serif;
+  --font-times-new-roman: "Times New Roman", Times, "Liberation Serif", serif;
+}
+
+html {
+  font-family: var(--font-times-new-roman);
+  scroll-padding-top: 7rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-friz-quadrata);
+}
+
+body {
+  color: rgb(255, 255, 255);
+  background-color: #000000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body::-webkit-scrollbar {
+  width: 6px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #0000001a;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #ffffff4d;
+  border-radius: 3px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+  background: #ffffff80;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.friz-quadrata {
+  font-family: 'Friz Quadrata', sans-serif !important;
+}
+
+.times {
+  font-family: 'Times New Roman', sans-serif !important;
+}
+
+.swiper-pagination-bullet {
+  background-color: #ffffff !important;
+  opacity: 0.5;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #fff !important;
+  opacity: 1;
+}
+
+.grecaptcha-badge {
+  visibility: hidden;
+}

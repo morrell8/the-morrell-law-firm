@@ -1,0 +1,28 @@
+.details summary {
+  justify-content: start;
+}
+
+.details summary::after {
+  content: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" ><path transform="rotate(180)" fill="none" stroke="rgb(194, 123, 77)" stroke-width="2" d="M-6.1 0L-17.902-12l11.804-12"></path></svg>');
+  width: 24px;
+  height: 24px;
+  margin-top: -20px;
+  cursor: pointer;
+}
+
+.details[open] summary::after {
+  transform: rotate(90deg);
+  margin-top: -10px;
+  margin-right: -10px;
+}
+
+@media (max-width: 600px) {
+  .details summary::after,
+  .details[open] summary::after {
+    transform: translateY(-6px);
+  }
+
+  .details[open] summary::after {
+    transform: translateY(-30px);
+  }
+}
